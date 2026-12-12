@@ -475,7 +475,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && aiOpen) { 
 /* ===================== LOG MASUK & BOOT ===================== */
 function loginView(msg = '') {
   return `<div class="login card">
-    <img src="logo.png" alt="Testpaper.com.my" class="login-logo">
+    <img src="cikgudocs-logo.svg" alt="CikguDocs" class="login-logo" style="height:90px">
     <h1>Selamat datang ke CikguDocs</h1>
     <p class="login-intro"><b>CikguDocs</b> ialah aplikasi web oleh Testpaper.com.my yang memudahkan guru menyiapkan dokumentasi program sekolah. Cikgu cuma isi maklumat program sekali, dan CikguDocs akan menjana semua dokumen seperti kertas kerja, surat lantikan, surat jemputan, buku program, laporan kewangan dan laporan program (OPR), sedia untuk dicetak. Cikgu AI Assistant pula boleh tolong menulis kandungan dan membaca resit atau senarai nama terus dari gambar. Kurangkan kerja perkeranian, lebih masa untuk murid. <b>Isi sekali, siap semua! ☺️</b></p>
     <p class="muted">Log masuk untuk simpan program anda secara online dan buka dari mana-mana peranti.</p>

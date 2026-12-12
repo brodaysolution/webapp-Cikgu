@@ -12,6 +12,7 @@ a { color:var(--pri-dark); }
 .brand img { height:52px; display:block; }
 .app-name small { display:block; font-family:'Nunito',sans-serif; font-size:.62em; font-weight:700; color:var(--pri-dark); line-height:1.1; }
 .app-name { line-height:1.1; font-size:1.25em; font-weight:800; padding-left:14px; border-left:2px dashed var(--line); }
+.app-name { display:flex; flex-wrap:wrap; align-items:center; column-gap:8px; } .app-name small { flex-basis:100%; padding-left:46px; } .app-logo { height:38px; width:38px; }
 .topbar nav { margin-left:auto; display:flex; gap:6px; }
 .topbar nav button { border:2px solid var(--pri); color:var(--pri-dark); background:#fff; border-radius:999px; font-weight:700; }
 .topbar nav button.active { background:var(--pri); color:#fff; }
